@@ -770,7 +770,7 @@ UTC_LINES = [
     "26 Nov 08:00 UTC  EU summit opens  |  26 Nov 13:00 UTC  Chess game 3, Geneva  |  26 Nov 17:00 UTC  Thanksgiving Day, USA",
 ]
 
-DATE_CHECK = ("DATE CHECK - THESE ARE NOT 26 NOVEMBER:  Saudi kidnapping in "
+DATE_CHECK = ("DATE CHECK — LEFT OUT, OTHER DAYS' NEWS:  Saudi kidnapping in "
               "Niger (21-22 Nov)  -  Qatar F1 decision (~10 Nov)  -  Huang resigns "
               "from Nvidia (11-12 Nov)  -  Norway oil licence verdict (13 Nov)  -  "
               "Kenya Ebola (11 Nov)  -  Lagarde resigns (29 Oct)  -  US midterms "
